@@ -18,7 +18,7 @@ const mainNavLinks = [
 ];
 
 const ctaNavLinks = [
-  { href: '/apply', label: 'Apply Now' },
+  { href: '/apply', label: 'Applicant page' },
   { href: '/become-a-partner', label: 'Become a Partner' },
 ];
 

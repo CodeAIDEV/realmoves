@@ -51,7 +51,7 @@ const testimonials = [
     name: 'Chidinma Okoro',
     role: 'Recruiter Partner',
     testimonial:
-      'Partnering with RealMoves Connect has been a game-changer. The commission structure is fair, and the RMbot tools make my job so much easier. A truly professional organization.',
+      'Partnering with RealMoves Connect has been a game-changer. The commission structure is fair, and the RM-bot tools make my job so much easier. A truly professional organization.',
     avatar: PlaceHolderImages.find((img) => img.id === 'testimonial-2')?.imageUrl,
     avatarFallback: 'CO',
   },
@@ -127,14 +127,14 @@ export default function Home() {
         </div>
       </section>
       
-      <section id="ai-tools" className="py-16 md:py-24 bg-primary/5">
+      <section id="rm-bot-tools" className="py-16 md:py-24 bg-primary/5">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center max-w-2xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-primary">
-              RMbot-Powered Tool for Success
+              RM-bot-Powered Tool for Success
             </h2>
             <p className="mt-4 text-lg text-foreground/70">
-              Leverage our cutting-edge RMbot to find the perfect program.
+              Leverage our cutting-edge RM-bot to find the perfect program.
             </p>
           </div>
           <div className="mt-12 flex justify-center">
@@ -146,7 +146,7 @@ export default function Home() {
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-foreground/70 mb-4">Tell us your background and interests, and our RMbot will recommend the best-fit programs for you.</p>
+                  <p className="text-foreground/70 mb-4">Tell us your background and interests, and our RM-bot will recommend the best-fit programs for you.</p>
                   <Button asChild variant="outline">
                     <Link href="/program-finder">Find Your Program</Link>
                   </Button>

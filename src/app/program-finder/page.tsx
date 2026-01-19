@@ -67,7 +67,7 @@ export default function ProgramFinderPage() {
               <CardTitle className="text-3xl font-bold text-primary flex items-center gap-2">
                 <Lightbulb /> Personalized Program Finder
               </CardTitle>
-              <CardDescription className="text-lg">Let our RMbot find the perfect program for you.</CardDescription>
+              <CardDescription className="text-lg">Let our RM-bot find the perfect program for you.</CardDescription>
             </CardHeader>
             <CardContent>
               <Form {...form}>
@@ -92,7 +92,7 @@ export default function ProgramFinderPage() {
                       <FormItem>
                         <FormLabel>Interests & Career Goals</FormLabel>
                         <FormControl>
-                          <Textarea rows={4} placeholder="e.g., Interested in data analytics, digital marketing, and AI. Aiming for a career as a data scientist." {...field} />
+                          <Textarea rows={4} placeholder="e.g., Interested in data analytics, digital marketing, and RM-bot. Aiming for a career as a data scientist." {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -120,7 +120,7 @@ export default function ProgramFinderPage() {
           </Card>
         </div>
         <div className="mt-8 md:mt-0">
-            <h2 className="text-2xl font-bold text-primary mb-4 flex items-center gap-2"><Sparkles className="text-accent"/> RMbot Recommendations</h2>
+            <h2 className="text-2xl font-bold text-primary mb-4 flex items-center gap-2"><Sparkles className="text-accent"/> RM-bot Recommendations</h2>
             <div className="p-6 rounded-lg bg-card border min-h-[400px]">
                 {isLoading && (
                     <div className="space-y-4">

@@ -87,7 +87,7 @@ export default function ApplyPage() {
                     <FormItem>
                       <FormLabel>Email Address</FormLabel>
                       <FormControl>
-                        <Input type="email" placeholder="e.g., john.doe@example.com" {...field} />
+                        <Input type="email" placeholder="e.g., realmove@realmovesconnect.com.ng" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -133,11 +133,6 @@ export default function ApplyPage() {
                     </FormItem>
                   )}
                 />
-                 <div className="space-y-2">
-                    <Label htmlFor="documents">Upload Documents (CV, Transcripts)</Label>
-                    <Input id="documents" type="file" multiple disabled />
-                    <p className="text-sm text-muted-foreground">File upload is for demonstration only.</p>
-                </div>
                 <FormField
                   control={form.control}
                   name="referralCode"
