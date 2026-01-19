@@ -12,8 +12,8 @@ const quickLinks = [
 ];
 
 const legalLinks = [
-  { href: '#', label: 'Privacy Policy' },
-  { href: '#', label: 'Terms & Conditions' },
+  { href: '/privacy-policy', label: 'Privacy Policy' },
+  { href: '/terms', label: 'Terms & Conditions' },
 ];
 
 const socialLinks = [
@@ -29,8 +29,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center space-x-2 mb-4">
-              <Icons.logo className="h-8 w-8 text-primary" />
-              <span className="text-xl font-bold">RealMoves Connect</span>
+              <Icons.logo className="h-10" />
             </Link>
             <p className="text-sm text-foreground/70">
               Your trusted partner in global education placement.
@@ -95,7 +94,7 @@ export function Footer() {
           <div className="flex space-x-4 mt-4 md:mt-0">
             {legalLinks.map((link) => (
               <Link
-                key={link.label}
+                key={link.href}
                 href={link.href}
                 className="hover:text-primary transition-colors"
               >

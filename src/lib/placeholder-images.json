@@ -41,24 +41,6 @@
       "description": "Team member 5 photo",
       "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg3NzQ4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person portrait"
-    },
-    {
-      "id": "visa-stamp-1",
-      "description": "Passport with a UK visa stamp.",
-      "imageUrl": "https://images.unsplash.com/photo-1556952554-32360c7b3969?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "visa stamp"
-    },
-    {
-      "id": "visa-stamp-2",
-      "description": "A page in a passport with a Canadian visa.",
-      "imageUrl": "https://images.unsplash.com/photo-1628169682245-1254d3b30177?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "canada visa"
-    },
-    {
-      "id": "visa-stamp-3",
-      "description": "Close-up of a visa stamp in a passport.",
-      "imageUrl": "https://images.unsplash.com/photo-1590674899474-c3f9158959a8?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      "imageHint": "passport stamp"
     }
   ]
 }

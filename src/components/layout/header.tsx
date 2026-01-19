@@ -43,8 +43,7 @@ export function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Icons.logo className="h-6 w-6 text-primary" />
-          <span className="font-bold">RealMoves Connect</span>
+          <Icons.logo />
         </Link>
 
         <nav className="hidden items-center space-x-6 text-sm font-medium md:flex">
@@ -72,8 +71,7 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="right">
               <Link href="/" className="flex items-center" onClick={() => setIsOpen(false)}>
-                <Icons.logo className="h-6 w-6 text-primary" />
-                <span className="ml-2 font-bold">RealMoves Connect</span>
+                <Icons.logo />
               </Link>
               <div className="mt-6 flex flex-col space-y-4">
                 {[...mainNavLinks, ...ctaNavLinks].map((link) => (
