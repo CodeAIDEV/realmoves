@@ -1,18 +1,24 @@
+'use client';
+
+import * as React from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import Link from 'next/link';
 import Image from 'next/image';
 import {
   GraduationCap,
-  Briefcase,
-  Lightbulb,
-  Rocket,
   Plane,
   FileText,
   Handshake,
+  Lightbulb,
 } from 'lucide-react';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { PlaceHolderImages, type ImagePlaceholder } from '@/lib/placeholder-images';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+} from '@/components/ui/carousel';
+import Autoplay from 'embla-carousel-autoplay';
 
 const services = [
   {
@@ -39,27 +45,46 @@ const services = [
 ];
 
 const testimonials = [
-  {
-    name: 'Adebayo Philips',
-    role: 'MSc. Student, UK',
-    testimonial:
-      'RealMoves Connect made my dream of studying in the UK a reality. Their process is transparent and their team is incredibly supportive. I couldn\'t have done it without them!',
-    avatar: PlaceHolderImages.find((img) => img.id === 'testimonial-1')?.imageUrl,
-    avatarFallback: 'AP',
-  },
-  {
-    name: 'Chidinma Okoro',
-    role: 'Recruiter Partner',
-    testimonial:
-      'Partnering with RealMoves Connect has been a game-changer. The commission structure is fair, and the RM-bot tools make my job so much easier. A truly professional organization.',
-    avatar: PlaceHolderImages.find((img) => img.id === 'testimonial-2')?.imageUrl,
-    avatarFallback: 'CO',
-  },
+    {
+        name: 'Adebayo P.',
+        role: 'MSc. Student, UK',
+        testimonial:
+        'RealMoves Connect made my dream of studying in the UK a reality. Their process is transparent and their team is incredibly supportive. I couldn\'t have done it without them!',
+    },
+    {
+        name: 'Chidinma O.',
+        role: 'Recruiter Partner',
+        testimonial:
+        'Partnering with RealMoves Connect has been a game-changer. The commission structure is fair, and the RM-bot tools make my job so much easier. A truly professional organization.',
+    },
+    {
+        name: 'Samuel B.',
+        role: 'BSc. Student, Canada',
+        testimonial:
+        'The guidance I received for my application to Canada was top-notch. They know exactly what universities are looking for.',
+    },
+    {
+        name: 'Fatima L.',
+        role: 'Parent',
+        testimonial:
+        'As a parent, I was worried about the process, but RealMoves Connect handled everything with such professionalism. My son is now studying in the USA.',
+    },
 ];
 
 const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-student');
 
+const visaImages = [
+  PlaceHolderImages.find((img) => img.id === 'visa-stamp-1'),
+  PlaceHolderImages.find((img) => img.id === 'visa-stamp-2'),
+  PlaceHolderImages.find((img) => img.id === 'visa-stamp-3'),
+].filter((img): img is ImagePlaceholder => !!img);
+
+
 export default function Home() {
+  const plugin = React.useRef(
+    Autoplay({ delay: 4000, stopOnInteraction: true })
+  );
+
   return (
     <div className="flex flex-col">
       <section className="relative w-full bg-primary/10 py-20 md:py-32">
@@ -166,27 +191,63 @@ export default function Home() {
               Hear from students and partners who trust RealMoves Connect.
             </p>
           </div>
-          <div className="mt-12 grid gap-8 md:grid-cols-2">
-            {testimonials.map((testimonial, index) => (
-              <Card key={index} className="bg-card shadow-lg">
-                <CardContent className="pt-6">
-                  <div className="flex items-start gap-4">
-                    <Avatar>
-                      <AvatarImage src={testimonial.avatar} alt={testimonial.name} />
-                      <AvatarFallback>{testimonial.avatarFallback}</AvatarFallback>
-                    </Avatar>
-                    <div className="flex-1">
-                      <blockquote className="text-foreground/80 border-l-2 border-accent pl-4 italic">
-                        {testimonial.testimonial}
-                      </blockquote>
-                      <p className="mt-4 font-semibold text-primary">{testimonial.name}</p>
-                      <p className="text-sm text-foreground/60">{testimonial.role}</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
+           <Carousel
+              plugins={[plugin.current]}
+              className="w-full mt-12"
+              opts={{
+                  align: "start",
+                  loop: true,
+              }}
+              onMouseEnter={plugin.current.stop}
+              onMouseLeave={plugin.current.reset}
+            >
+              <CarouselContent>
+                  {testimonials.map((testimonial, index) => (
+                  <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
+                      <div className="p-1">
+                      <Card className="bg-card shadow-lg h-full">
+                          <CardContent className="pt-6 flex flex-col justify-between h-full">
+                              <blockquote className="text-foreground/80 border-l-2 border-accent pl-4 italic mb-4">
+                                  {testimonial.testimonial}
+                              </blockquote>
+                              <div>
+                                <p className="mt-4 font-semibold text-primary">{testimonial.name}</p>
+                                <p className="text-sm text-foreground/60">{testimonial.role}</p>
+                              </div>
+                          </CardContent>
+                      </Card>
+                      </div>
+                  </CarouselItem>
+                  ))}
+              </CarouselContent>
+            </Carousel>
+        </div>
+      </section>
+
+      <section id="visa-success" className="py-16 md:py-24 bg-primary/5">
+        <div className="container mx-auto px-4 md:px-6">
+            <div className="text-center max-w-2xl mx-auto">
+                <h2 className="text-3xl md:text-4xl font-bold text-primary">
+                    Visuals of Our Success
+                </h2>
+                <p className="mt-4 text-lg text-foreground/70">
+                    A glimpse into the successful visa outcomes we help facilitate.
+                </p>
+            </div>
+            <div className="mt-12 grid gap-8 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+                {visaImages.map((image) => (
+                <div key={image.id} className="relative aspect-[3/4] rounded-lg overflow-hidden shadow-lg hover:shadow-primary/20 hover:-translate-y-2 transition-all duration-300">
+                    <Image
+                        src={image.imageUrl}
+                        alt={image.description}
+                        fill
+                        className="object-cover"
+                        data-ai-hint={image.imageHint}
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    />
+                </div>
+                ))}
+            </div>
         </div>
       </section>
 

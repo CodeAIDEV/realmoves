@@ -7,18 +7,6 @@
       "imageHint": "student graduation"
     },
     {
-      "id": "testimonial-1",
-      "description": "Avatar for a male student testimonial.",
-      "imageUrl": "https://images.unsplash.com/photo-1521146764736-56c929d59c83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2ODc0MjM5MHww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person face"
-    },
-    {
-      "id": "testimonial-2",
-      "description": "Avatar for a female partner testimonial.",
-      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMGZhY2V8ZW58MHx8fHwxNzY4NzgzNDM1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "woman face"
-    },
-    {
       "id": "about-office",
       "description": "A modern and bright office space.",
       "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzY4Nzk3OTQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -53,6 +41,24 @@
       "description": "Team member 5 photo",
       "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njg3NzQ4OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person portrait"
+    },
+    {
+      "id": "visa-stamp-1",
+      "description": "Passport with a UK visa stamp.",
+      "imageUrl": "https://images.unsplash.com/photo-1556952554-32360c7b3969?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "visa stamp"
+    },
+    {
+      "id": "visa-stamp-2",
+      "description": "A page in a passport with a Canadian visa.",
+      "imageUrl": "https://images.unsplash.com/photo-1628169682245-1254d3b30177?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "canada visa"
+    },
+    {
+      "id": "visa-stamp-3",
+      "description": "Close-up of a visa stamp in a passport.",
+      "imageUrl": "https://images.unsplash.com/photo-1590674899474-c3f9158959a8?q=80&w=1080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "passport stamp"
     }
   ]
 }
