@@ -43,7 +43,7 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Icons.logo className="h-6 w-6 text-primary" />
-          <span className="font-bold">GlobalEduConnect</span>
+          <span className="font-bold">RealMoves Connect</span>
         </Link>
 
         <nav className="hidden items-center space-x-6 text-sm font-medium md:flex">
@@ -72,7 +72,7 @@ export function Header() {
             <SheetContent side="right">
               <Link href="/" className="flex items-center" onClick={() => setIsOpen(false)}>
                 <Icons.logo className="h-6 w-6 text-primary" />
-                <span className="ml-2 font-bold">GlobalEduConnect</span>
+                <span className="ml-2 font-bold">RealMoves Connect</span>
               </Link>
               <div className="mt-6 flex flex-col space-y-4">
                 {[...mainNavLinks, ...ctaNavLinks].map((link) => (

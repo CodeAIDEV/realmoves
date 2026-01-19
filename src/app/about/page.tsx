@@ -23,7 +23,7 @@ export default function AboutPage() {
               RealMoves Connect Limited is a trusted educational consultancy and international student placement agency dedicated to guiding individuals on their journey to global academic success. Headquartered in Nigeria, we specialize in helping students secure admissions into reputable universities across Canada, the United Kingdom, the United States, Europe, and other top study destinations.
             </p>
              <p className="mt-4 text-lg text-foreground/80">
-              Since our inception, we have remained committed to making international education accessible, straightforward, and rewarding for students, families, and partners. Whether you are a first-time applicant, a working professional looking to upskill, or an independent recruiter interested in earning through referrals, GlobalEduConnect is your reliable partner.
+              Since our inception, we have remained committed to making international education accessible, straightforward, and rewarding for students, families, and partners. Whether you are a first-time applicant, a working professional looking to upskill, or an independent recruiter interested in earning through referrals, RealMoves Connect is your reliable partner.
             </p>
           </div>
            {aboutImage && (
@@ -72,7 +72,7 @@ export default function AboutPage() {
                 <CardContent className="p-10 text-center">
                     <h2 className="text-3xl font-bold">Join Our Network</h2>
                     <p className="mt-4 text-lg opacity-90 max-w-3xl mx-auto">
-                        Whether you&apos;re a prospective student or a recruiter looking to partner with a result-oriented agency, GlobalEduConnect is ready to serve you with excellence, transparency, and unmatched dedication.
+                        Whether you&apos;re a prospective student or a recruiter looking to partner with a result-oriented agency, RealMoves Connect is ready to serve you with excellence, transparency, and unmatched dedication.
                     </p>
                 </CardContent>
             </Card>

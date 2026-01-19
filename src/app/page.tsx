@@ -43,7 +43,7 @@ const testimonials = [
     name: 'Adebayo Philips',
     role: 'MSc. Student, UK',
     testimonial:
-      'GlobalEduConnect made my dream of studying in the UK a reality. Their process is transparent and their team is incredibly supportive. I couldn\'t have done it without them!',
+      'RealMoves Connect made my dream of studying in the UK a reality. Their process is transparent and their team is incredibly supportive. I couldn\'t have done it without them!',
     avatar: PlaceHolderImages.find((img) => img.id === 'testimonial-1')?.imageUrl,
     avatarFallback: 'AP',
   },
@@ -51,7 +51,7 @@ const testimonials = [
     name: 'Chidinma Okoro',
     role: 'Recruiter Partner',
     testimonial:
-      'Partnering with GlobalEduConnect has been a game-changer. The commission structure is fair, and the AI tools make my job so much easier. A truly professional organization.',
+      'Partnering with RealMoves Connect has been a game-changer. The commission structure is fair, and the AI tools make my job so much easier. A truly professional organization.',
     avatar: PlaceHolderImages.find((img) => img.id === 'testimonial-2')?.imageUrl,
     avatarFallback: 'CO',
   },
@@ -163,7 +163,7 @@ export default function Home() {
               Success Stories
             </h2>
             <p className="mt-4 text-lg text-foreground/70">
-              Hear from students and partners who trust GlobalEduConnect.
+              Hear from students and partners who trust RealMoves Connect.
             </p>
           </div>
           <div className="mt-12 grid gap-8 md:grid-cols-2">

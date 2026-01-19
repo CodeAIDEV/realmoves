@@ -47,7 +47,7 @@ export default function ApplyPage() {
             <CheckCircle className="h-16 w-16 text-green-500 mx-auto mb-4" />
             <h1 className="text-2xl font-bold text-primary">Application Submitted!</h1>
             <p className="mt-4 text-foreground/80">
-                Thank you for applying through GlobalEduConnect. Our team will review your application and get in touch with you shortly to discuss the next steps.
+                Thank you for applying through RealMoves Connect. Our team will review your application and get in touch with you shortly to discuss the next steps.
             </p>
             <Button onClick={() => setIsSubmitted(false)} className="mt-6">Submit Another Application</Button>
         </Card>
@@ -164,7 +164,7 @@ export default function ApplyPage() {
                     </FormControl>
                     <div className="space-y-1 leading-none">
                       <FormLabel>
-                       I consent to GlobalEduConnect processing my data and contacting me.
+                       I consent to RealMoves Connect processing my data and contacting me.
                       </FormLabel>
                       <FormMessage />
                     </div>

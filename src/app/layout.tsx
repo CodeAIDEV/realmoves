@@ -8,7 +8,7 @@ import { Toaster } from '@/components/ui/toaster';
 const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 
 export const metadata: Metadata = {
-  title: 'GlobalEduConnect',
+  title: 'RealMoves Connect',
   description: 'Your Trusted Partner in Global Education Placement',
 };
 

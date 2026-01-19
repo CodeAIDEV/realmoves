@@ -56,7 +56,7 @@ export default function BecomeAPartnerPage() {
                 <Handshake className="h-16 w-16 text-primary mx-auto mb-4" />
                 <h1 className="text-2xl font-bold text-primary">Welcome Aboard!</h1>
                 <p className="mt-4 text-foreground/80">
-                    Thank you for your interest in partnering with GlobalEduConnect. We've received your information and our partnership team will contact you shortly with onboarding details.
+                    Thank you for your interest in partnering with RealMoves Connect. We've received your information and our partnership team will contact you shortly with onboarding details.
                 </p>
                 <Button onClick={() => setIsSubmitted(false)} className="mt-6">Back to Form</Button>
             </Card>
