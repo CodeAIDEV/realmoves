@@ -7,7 +7,7 @@ const quickLinks = [
   { href: '/about', label: 'About Us' },
   { href: '/offers', label: 'Our Offers' },
   { href: '/team', label: 'Team' },
-  { href: '/apply', label: 'Apply Now' },
+  { href: '/apply', label: 'Applicant page' },
   { href: '/become-a-partner', label: 'Become a Partner' },
 ];
 
@@ -95,7 +95,7 @@ export function Footer() {
           <div className="flex space-x-4 mt-4 md:mt-0">
             {legalLinks.map((link) => (
               <Link
-                key={link.href}
+                key={link.label}
                 href={link.href}
                 className="hover:text-primary transition-colors"
               >
