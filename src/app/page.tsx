@@ -7,7 +7,6 @@ import {
   GraduationCap,
   Briefcase,
   Lightbulb,
-  Calculator,
   Rocket,
   Plane,
   FileText,
@@ -132,14 +131,14 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center max-w-2xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-primary">
-              AI-Powered Tools for Success
+              AI-Powered Tool for Success
             </h2>
             <p className="mt-4 text-lg text-foreground/70">
-              Leverage our cutting-edge AI to find the perfect program and estimate your potential earnings.
+              Leverage our cutting-edge AI to find the perfect program.
             </p>
           </div>
-          <div className="mt-12 grid gap-8 md:grid-cols-2">
-            <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+          <div className="mt-12 flex justify-center">
+            <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden max-w-lg w-full">
                 <CardHeader>
                   <div className="flex items-center gap-4">
                     <div className="bg-primary/10 p-3 rounded-full"><Lightbulb className="h-6 w-6 text-primary"/></div>
@@ -150,20 +149,6 @@ export default function Home() {
                   <p className="text-foreground/70 mb-4">Tell us your background and interests, and our AI will recommend the best-fit programs for you.</p>
                   <Button asChild variant="outline">
                     <Link href="/program-finder">Find Your Program</Link>
-                  </Button>
-                </CardContent>
-            </Card>
-            <Card className="shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
-                <CardHeader>
-                   <div className="flex items-center gap-4">
-                    <div className="bg-primary/10 p-3 rounded-full"><Calculator className="h-6 w-6 text-primary"/></div>
-                    <CardTitle>Commission Estimator</CardTitle>
-                  </div>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-foreground/70 mb-4">Recruiter partners can estimate potential commissions and get tips to improve student applications.</p>
-                   <Button asChild variant="outline">
-                    <Link href="/commission-estimator">Estimate Earnings</Link>
                   </Button>
                 </CardContent>
             </Card>
