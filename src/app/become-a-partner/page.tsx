@@ -188,11 +188,6 @@ export default function BecomeAPartnerPage() {
                         </FormItem>
                     )}
                 />
-              <div className="space-y-2">
-                    <Label htmlFor="documents">Upload ID or Business Card (Optional)</Label>
-                    <Input id="documents" type="file" disabled />
-                    <p className="text-sm text-muted-foreground">File upload is for demonstration only.</p>
-                </div>
                <FormField
                 control={form.control}
                 name="consent"
