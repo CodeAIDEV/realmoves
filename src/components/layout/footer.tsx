@@ -6,6 +6,7 @@ import { Linkedin, Twitter, Facebook, Phone, Mail, MapPin } from 'lucide-react';
 const quickLinks = [
   { href: '/about', label: 'About Us' },
   { href: '/offers', label: 'Our Offers' },
+  { href: '/team', label: 'Team' },
   { href: '/apply', label: 'Apply Now' },
   { href: '/become-a-partner', label: 'Become a Partner' },
 ];

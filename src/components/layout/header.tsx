@@ -13,6 +13,7 @@ const mainNavLinks = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About Us' },
   { href: '/offers', label: 'Our Offers' },
+  { href: '/team', label: 'Team' },
   { href: '/program-finder', label: 'Program Finder' },
 ];
 

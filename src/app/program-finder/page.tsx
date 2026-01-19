@@ -67,7 +67,7 @@ export default function ProgramFinderPage() {
               <CardTitle className="text-3xl font-bold text-primary flex items-center gap-2">
                 <Lightbulb /> Personalized Program Finder
               </CardTitle>
-              <CardDescription className="text-lg">Let our AI find the perfect program for you.</CardDescription>
+              <CardDescription className="text-lg">Let our RMbot find the perfect program for you.</CardDescription>
             </CardHeader>
             <CardContent>
               <Form {...form}>
@@ -120,7 +120,7 @@ export default function ProgramFinderPage() {
           </Card>
         </div>
         <div className="mt-8 md:mt-0">
-            <h2 className="text-2xl font-bold text-primary mb-4 flex items-center gap-2"><Sparkles className="text-accent"/> AI Recommendations</h2>
+            <h2 className="text-2xl font-bold text-primary mb-4 flex items-center gap-2"><Sparkles className="text-accent"/> RMbot Recommendations</h2>
             <div className="p-6 rounded-lg bg-card border min-h-[400px]">
                 {isLoading && (
                     <div className="space-y-4">
